@@ -1031,7 +1031,7 @@ msgstr "चित्रगुप्त जयंती"
 
 #. Maharishi Kashyap and Maharaj Nishad Raj's Graha Birthday.
 msgid "Maharshi Kashyap and Maharaj Nishad Raj's Graha Jayanti"
-msgstr "महर्षि कश्यप और महाराज निषाद राज की ग्रह जयंती"
+msgstr "महर्षि कश्यप और महाराज निषाद राज की गुह जयंती"
 
 #. Chandrashekhar's Birthday.
 msgid "Chandrashekhar's Jayanti"
